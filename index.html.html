@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mokobi Enterprises | Security, Protection & Logistics</title>
+
+<meta name="description" content="Mokobi Enterprises provides security, protection and logistics services. Contact us in Johannesburg, Bochum/Senwabarwana and Musina, South Africa.">
+
+<style>
+:root {
+    --black: #080808;
+    --dark: #151515;
+    --gold: #e6bf66;
+    --white: #ffffff;
+    --gray: #cccccc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: #101010;
+    border-bottom: 2px solid var(--gold);
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    color: var(--gold);
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 70px 20px;
+    background: linear-gradient(
+        135deg,
+        #080808,
+        #28200f,
+        #080808
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero img {
+    width: 240px;
+    max-width: 80%;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    color: var(--gold);
+    margin: 10px 0;
+}
+
+.hero h2 {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: var(--gray);
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: var(--gold);
+    color: #000;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--gold);
+    border: 2px solid var(--gold);
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 34px;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+section > p {
+    max-width: 850px;
+    margin: 20px auto;
+    color: var(--gray);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 250px), 1fr)
+    );
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: var(--dark);
+    border: 1px solid #a88b45;
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #8b6d2d55;
+}
+
+.card h3 {
+    color: var(--gold);
+}
+
+.card p {
+    color: var(--gray);
+}
+
+.card ul {
+    text-align: left;
+    color: var(--gray);
+    padding-left: 22px;
+}
+
+.dark-section {
+    background: #111;
+}
+
+.profile {
+    max-width: 900px;
+    margin: auto;
+    text-align: left;
+}
+
+.profile h3 {
+    color: var(--gold);
+}
+
+.profile p {
+    color: var(--gray);
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.contact-info {
+    margin-top: 25px;
+}
+
+.contact-info p {
+    overflow-wrap: anywhere;
+}
+
+.contact-info a {
+    color: var(--gold);
+}
+
+footer {
+    background: #050505;
+    border-top: 1px solid var(--gold);
+    padding: 30px;
+    text-align: center;
+    color: var(--gray);
+}
+
+footer a {
+    color: var(--gold);
+}
+
+@media (max-width: 650px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    section {
+        padding: 55px 20px;
+    }
+
+    .hero h2 {
+        font-size: 15px;
+        letter-spacing: 1px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <a class="brand" href="#home">
+        MOKOBI ENTERPRISES
+    </a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#profile">Profile</a>
+        <a href="#locations">Locations</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+    <img src="logo.png.png"
+         alt="Mokobi Enterprises Buffalo Logo">
+
+    <h1>MOKOBI ENTERPRISES</h1>
+
+    <h2>SECURITY | PROTECTION | LOGISTICS</h2>
+
+    <p>
+        YOUR SAFETY. OUR PRIORITY.
+    </p>
+
+    <p>
+        Professional security, protection and
+        logistics solutions for individuals,
+        businesses and organisations.
+    </p>
+
+    <div>
+        <a href="#services" class="btn">
+            Explore Our Services
+        </a>
+
+        <a href="#profile" class="btn btn-outline">
+            Company Profile
+        </a>
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2>ABOUT MOKOBI ENTERPRISES</h2>
+
+    <p>
+        Mokobi Enterprises is a South African
+        business focused on security, protection
+        and logistics services.
+    </p>
+
+    <p>
+        We aim to provide dependable solutions
+        that support the safety, security and
+        operational needs of our clients.
+    </p>
+
+    <p>
+        Our business serves customers in
+        Johannesburg, Bochum/Senwabarwana
+        and Musina.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>OUR VISION</h3>
+            <p>
+                To become a trusted provider
+                of security, protection and
+                logistics solutions in South Africa.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>OUR MISSION</h3>
+            <p>
+                To deliver professional,
+                reliable and customer-focused
+                services that meet the needs
+                of our clients.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>OUR VALUES</h3>
+            <p>
+                Integrity, professionalism,
+                safety, reliability,
+                accountability and excellence.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="dark-section">
+
+    <h2>OUR SERVICES</h2>
+
+    <p>
+        Discover our three main business
+        service categories.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>🛡 SECURITY</h3>
+
+            <p>
+                Security solutions for
+                businesses, properties
+                and organisations.
+            </p>
+
+            <a href="#contact" class="btn">
+                Enquire Now
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🔒 PROTECTION</h3>
+
+            <p>
+                Protection services focused
+                on supporting the safety
+                of people and assets.
+            </p>
+
+            <a href="#contact" class="btn">
+                Enquire Now
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🚚 LOGISTICS</h3>
+
+            <p>
+                Logistics solutions
+                designed to support
+                transportation and
+                business operations.
+            </p>
+
+            <a href="#contact" class="btn">
+                Enquire Now
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- COMPANY PROFILE -->
+
+<section id="profile">
+
+    <h2>COMPANY PROFILE</h2>
+
+    <div class="profile">
+
+        <h3>Company Overview</h3>
+
+        <p>
+            Mokobi Enterprises operates in
+            the security, protection and
+            logistics sectors.
+        </p>
+
+        <p>
+            Our objective is to provide
+            dependable services while
+            developing strong and lasting
+            relationships with customers.
+        </p>
+
+        <h3>Our Commitment</h3>
+
+        <p>
+            We are committed to professionalism,
+            integrity, customer satisfaction
+            and continuous improvement.
+        </p>
+
+        <h3>Our Business Sectors</h3>
+
+        <p>
+            Security services,
+            protection solutions
+            and logistics services.
+        </p>
+
+        <h3>Service Locations</h3>
+
+        <p>
+            Johannesburg, Gauteng;
+            Bochum/Senwabarwana, Limpopo;
+            and Musina, Limpopo.
+        </p>
+
+        <h3>Customer Enquiries</h3>
+
+        <p>
+            Customers can contact Mokobi
+            Enterprises to discuss their
+            service requirements and
+            request quotations.
+        </p>
+
+    </div>
+
+    <a href="Mokobi_Enterprises_Company_Profile.pdf"
+   class="btn"
+   download>
+    📄 Download Company Profile
+</a>
+        
+    
+
+</section>
+
+<!-- LOCATIONS -->
+
+<section id="locations" class="dark-section">
+
+    <h2>OUR LOCATIONS</h2>
+
+    <p>
+        Contact us about services
+        in the following areas.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>JOHANNESBURG</h3>
+            <p>Gauteng, South Africa</p>
+        </div>
+
+        <div class="card">
+            <h3>BOCHUM / SENWABARWANA</h3>
+            <p>Limpopo, South Africa</p>
+        </div>
+
+        <div class="card">
+            <h3>MUSINA</h3>
+            <p>Limpopo, South Africa</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2>CONTACT MOKOBI ENTERPRISES</h2>
+
+    <p>
+        Need security, protection
+        or logistics services?
+    </p>
+
+    <p>
+        Contact us today to discuss
+        your requirements.
+    </p>
+
+    <div class="contact-links">
+
+        <a class="btn"
+           href="tel:+27675899559">
+            📞 Call Us
+        </a>
+
+        <a class="btn"
+           href="https://wa.me/27675899559"
+           target="_blank"
+           rel="noopener noreferrer">
+            💬 WhatsApp
+        </a>
+
+        <a class="btn"
+           href="mailto:mokobienterprises51@gmail.com">
+            ✉ Email Us
+        </a>
+
+        <a class="btn"
+           href="https://www.instagram.com/mokobi_enterprise/"
+           target="_blank"
+           rel="noopener noreferrer">
+            📸 Instagram
+        </a>
+
+    </div>
+
+    <div class="contact-info">
+
+        <p>
+            <strong>Phone / WhatsApp:</strong>
+            067 589 9559
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:mokobienterprises51@gmail.com">
+                mokobienterprises51@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>Instagram:</strong>
+            @mokobi_enterprise
+        </p>
+
+    </div>
+
+    <a class="btn"
+       href="https://wa.me/27675899559?text=Hello%20Mokobi%20Enterprises%2C%20I%20would%20like%20to%20request%20a%20quotation."
+       target="_blank"
+       rel="noopener noreferrer">
+        REQUEST A QUOTATION
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>MOKOBI ENTERPRISES</h3>
+
+    <p>
+        SECURITY | PROTECTION | LOGISTICS
+    </p>
+
+    <p>
+        Johannesburg | Bochum/Senwabarwana | Musina
+    </p>
+
+    <p>
+        © <span id="year"></span>
+        Mokobi Enterprises.
+        All Rights Reserved.
+    </p>
+
+    <a href="#home">Back to Top ↑</a>
+
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
